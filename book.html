@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="book.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>www.emirates.com//book a flight</title>
+</head>
+<body>
+    
+    <div class="book-container">
+        <h2>Book a flight ticket with Emirates</h2>
+        <div class="trip-type">
+            <label><input type="radio" name="trip" id="oneway">One Way</label>
+            <label><input type="radio" name="trip" id="return" checked>Return</label>
+        </div>
+
+        <div class="form-type">
+        <input type="text" placeholder="Departure airport" id="departure">
+        <input type="text" placeholder="Arrival airport" id="arrival">
+        <input type="number" placeholder="Passengers" id="passengers">
+        </div>
+
+        <div class="form-type">
+            <select id="class">
+                <option>Select Class</option>
+                <option>Economy Class</option>
+                <option>Premium Economy</option>
+                <option>Business Class</option>
+                <option>First Class</option>
+            </select>
+        </div>
+
+        <div class="form-type">
+            <input type="date" placeholder="Departing" id="departing">
+            <input type="date" placeholder="Returning" id="returning">
+        </div>
+
+        <button onclick="Done()">Done</button>
+    </div>
+    
+    <script src="project1.js"></script>
+</body>
+</html>

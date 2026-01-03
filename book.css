@@ -1,0 +1,51 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-image: url(https://media.istockphoto.com/id/488788398/vector/dubai-skyline-silhouette-on-sunset-background.jpg?s=612x612&w=0&k=20&c=auD12tRSxs3zdVOzPHK_LFcgQtCwS2P_3B46SvfmIhY=);
+}
+.book-container{
+    /* background-color: white; */
+    padding: 50px;
+    width: 500px;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+h2{
+    margin-bottom: 30px;
+    font-size: 31px;
+    color: white;
+}
+.trip-type{
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.form-type{
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+input, select{
+    padding: 10px;
+    border: 1px solid #1630f1;
+    border-radius: 10px;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: #c00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover{
+    background-color: #a00;
+    color: navy;
+}

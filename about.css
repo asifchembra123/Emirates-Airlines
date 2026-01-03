@@ -1,0 +1,86 @@
+header{
+    background-color: pink;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+h1{
+    background-color: pink;
+    color: #c2185c;
+    padding: 1rem;
+    text-align: center;
+    font-size: 50px;
+}
+.logo{
+    height: auto;
+    width: 12%;
+    cursor: pointer;
+}
+.logo2{
+    height: auto;
+    width: 12%;
+    cursor: pointer;
+}
+.logo:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+}
+.logo2:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+}
+.abouthead{
+    background-image: url(https://c.ekstatic.net/ecl/airport/airfield/terminal-t3-outdoor-view-b-t1024x480.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.more{
+    text-align: center;
+    padding: 50px;
+    font-size: xx-large;
+}
+.team{
+    text-align: center;
+    padding: 100px;
+    font-size: x-large;
+    margin-bottom: 50px;
+    background-color: rgba(249, 244, 244, 0.977);
+}
+.team :hover{
+    transform: scale(1.05);
+     box-shadow: 0 8px 16px;
+}
+.chairman{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    font-size: larger;
+    padding: 20px;
+}
+.president{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    font-size: larger;
+    padding: 20px;
+}
+.chief{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    font-size: larger;
+    padding: 20px;
+}
+.teaminfo img:hover{
+     transform: scale(1.05);
+}
+.click{
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}

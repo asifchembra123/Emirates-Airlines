@@ -1,0 +1,18 @@
+.logo{
+    height: auto;
+    width: 12%;
+    cursor: pointer;
+}
+.logo2{
+    height: auto;
+    width: 12%;
+    cursor: pointer;
+}
+.logo:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+}
+.logo2:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+}

@@ -1,0 +1,9 @@
+.head{
+    background-image: url(https://simpleflying.com/wp-content/uploads/2021/08/3-681508-1160x838.jpg);
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    justify-content: center;
+    font-size:xx-large;
+}

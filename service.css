@@ -1,0 +1,79 @@
+body{
+    background-color: rgb(233, 248, 248);
+}
+.head{
+    background-image: url(https://content.presspage.com/uploads/2431/b0b6043c-7e8d-4a6a-93ad-e7c8d1d6ef84/1920_a380-new-livery2.jpg?10000);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    height: 80vh;
+    justify-content: center;
+    font-size:xx-large;
+}
+.service{
+    text-align: center;
+    padding: 100px;
+    font-size: x-large;
+    margin-bottom: 50px;
+}
+.total{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+.service-box{
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+.service-box h5{
+    margin-top: 2;
+    font-size: 25px;
+    text-align: center;
+}
+.service-box p{
+    font-size: 20px;
+}
+button{
+    background-color: blue;
+    color: white;
+    border:none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover{
+    background-color: rgb(234, 223, 223);
+}
+a:hover{
+    color: blue;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.pic{
+    display: flex;
+    justify-content: center;
+    height: 150px;
+    width: 1300px;
+    gap: 3px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+.pic img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px;
+    border-radius: 20px;
+}
+.pic img{
+    border-radius: 20px;
+}
